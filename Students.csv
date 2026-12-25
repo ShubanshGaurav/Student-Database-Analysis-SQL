@@ -1,0 +1,16 @@
+Name,College,Branch,College_Fees
+Student_01,College_A,MBA,31800
+Student_02,College_B,BTECH,32950
+Student_03,College_C,MCA,34100
+Student_04,College_D,BA,35250
+Student_05,College_E,MTECH,36400
+Student_06,College_A,BSC,37550
+Student_07,College_B,BCA,38700
+Student_08,College_C,MTECH,39850
+Student_09,College_D,MBA,41000
+Student_10,College_E,BTECH,42150
+Student_11,College_A,BA,43300
+Student_12,College_B,MCA,44450
+Student_13,College_C,BSC,45600
+Student_14,College_D,MTECH,46750
+Student_15,College_E,BBA,47900
